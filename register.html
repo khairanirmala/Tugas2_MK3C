@@ -13,23 +13,23 @@
     <form action="#">
         <label for="nama_lengkap">Nama Lengkap:</label>
         <input type="text" name="nama_lengkap" id="nama_lengkap"
-        placeholder="Masukkan Nama Lengkap">
+        placeholder="Masukkan Nama Lengkap" required>
 
         <label for="username">Username</label>
         <input type="text" name="username" id="username"
-        placeholder="Masukkan Username">
+        placeholder="Masukkan Username" required>
 
         <label for="email">Email</label>
         <input type="email" name="email" id="email"
-        placeholder="Masukkan Email">
+        placeholder="Masukkan Email" required>
 
         <label for="password">Password</label>
         <input type="password" name="password" id="password"
-        placeholder="Masukkan Password">
+        placeholder="Masukkan Password" required>
 
         <label for="konfirm_password">Konfirmasi Password</label>
         <input type="password" name="konfirm_password" id="konfirm_password"
-        placeholder="Masukkan Kembali Password">
+        placeholder="Masukkan Kembali Password" required>
 
         <label for="tanggal_lahir">Tanggal lahir</label>
         <input type="date" name="tanggal_lahir" id="tanggal_lahir">
@@ -46,23 +46,26 @@
       
 
         <!-- Drop Down Pilihan Kelas-->
-        <label for="kelas">Kelas</label>
+    <label for="kelas">Kelas</label>
     <select name="kelas" id="kelas" required>
         <option value="" disabled selected>Pilih Kelas</option>
         <option value="XI PPLG 3">XI PPLG 3</option>
         <option value="XI PPLG 4">XI PPLG 4</option>
         <option value="XII PPLG 5">XII PPLG 5</option>
     </select>
-
     <label for="alamat">Alamat</label>
         <input type="text" name="alamat" id="alamat"
         placeholder="Masukkan Alamat">
 
-        <button type="submit">Daftar</button>
-        <p>Sudah memiliki akun?
-            <a href="index.html">Login Di sini</a>
-        </p>
+    <label for="setuju">Saya menyetujui syarat dan ketentuan</label>
+            <input type="checkbox" id="setuju" name="syarat" value="ya">
+
+            <button type="submit" onclick="cekRegister()">Daftar</button>
+            <p>Sudah memiliki akun?
+                <a href="index.html">Login Di sini</a>
+            </p>
     </form>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
